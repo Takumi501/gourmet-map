@@ -1,0 +1,322 @@
+.map-app {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(360px, 430px) 1fr;
+  color: #26201b;
+  background: #f8f4ee;
+}
+
+.shop-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  height: 100vh;
+  padding: 26px;
+  overflow-y: auto;
+  border-right: 1px solid #e7ded2;
+  background: #fffaf3;
+}
+
+.panel-header {
+  display: grid;
+  gap: 12px;
+}
+
+.panel-header p {
+  margin: 0;
+  color: #6f6255;
+  line-height: 1.7;
+}
+
+.eyebrow {
+  color: #b23a21;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-transform: uppercase;
+}
+
+h1,
+h2 {
+  margin: 0;
+  letter-spacing: 0;
+}
+
+h1 {
+  font-size: 2.15rem;
+  line-height: 1.12;
+}
+
+h2 {
+  font-size: 1.35rem;
+  line-height: 1.35;
+}
+
+.summary-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+}
+
+.summary-row span {
+  display: grid;
+  min-height: 42px;
+  place-items: center;
+  border: 1px solid #eadfd2;
+  border-radius: 8px;
+  color: #533c2c;
+  font-size: 0.86rem;
+  font-weight: 800;
+  background: #fff;
+}
+
+.shop-list {
+  display: grid;
+  gap: 10px;
+}
+
+.shop-card {
+  width: 100%;
+  min-height: 116px;
+  padding: 14px;
+  border: 1px solid #eadfd2;
+  border-radius: 8px;
+  color: inherit;
+  text-align: left;
+  background: #fff;
+  cursor: pointer;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+.shop-card:hover,
+.shop-card.is-active {
+  border-color: #d64b2a;
+  box-shadow: 0 10px 28px rgba(96, 54, 22, 0.12);
+  transform: translateY(-1px);
+}
+
+.shop-card__topline,
+.shop-card__address,
+.shop-card__meta {
+  display: block;
+}
+
+.shop-card__topline {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 8px;
+}
+
+.shop-card__topline strong {
+  font-size: 1rem;
+  line-height: 1.35;
+}
+
+.shop-card__topline span {
+  flex: 0 0 auto;
+  min-width: 54px;
+  padding: 4px 7px;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 0.82rem;
+  font-weight: 800;
+  text-align: center;
+  background: #b23a21;
+}
+
+.shop-card__address {
+  color: #786a5b;
+  font-size: 0.88rem;
+  line-height: 1.55;
+}
+
+.shop-card__meta {
+  margin-top: 8px;
+  color: #4b4036;
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.detail-panel {
+  padding: 18px;
+  border: 1px solid #eadfd2;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.detail-label {
+  margin: 0 0 8px;
+  color: #b23a21;
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+dl {
+  display: grid;
+  gap: 10px;
+  margin: 16px 0 0;
+}
+
+dl div {
+  display: grid;
+  grid-template-columns: 92px 1fr;
+  gap: 12px;
+}
+
+dt {
+  color: #8a7968;
+  font-size: 0.82rem;
+  font-weight: 800;
+}
+
+dd {
+  margin: 0;
+  color: #2f2923;
+  line-height: 1.55;
+}
+
+.detail-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.detail-actions a {
+  display: grid;
+  min-height: 42px;
+  place-items: center;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 800;
+  text-decoration: none;
+  background: #292524;
+}
+
+.detail-actions a:first-child {
+  background: #b23a21;
+}
+
+.map-panel,
+.leaflet-container {
+  min-height: 100vh;
+}
+
+.leaflet-container {
+  width: 100%;
+  background: #e8efe8;
+}
+
+.ramen-marker {
+  display: grid;
+  place-items: center;
+}
+
+.ramen-marker span {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  border: 3px solid #fff;
+  border-radius: 999px;
+  color: #fff;
+  background: #b91c1c;
+  box-shadow: 0 8px 16px rgba(72, 30, 12, 0.3);
+}
+
+.ramen-marker svg {
+  width: 30px;
+  height: 30px;
+}
+
+.marker-steam,
+.marker-rim,
+.marker-noodles {
+  fill: none;
+  stroke: #fff7ed;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 3.2;
+}
+
+.marker-bowl {
+  fill: #fff7ed;
+}
+
+.marker-noodles {
+  stroke: #b91c1c;
+  stroke-width: 2.4;
+}
+
+.marker-egg {
+  fill: #facc15;
+}
+
+.popup-content {
+  display: grid;
+  gap: 4px;
+  min-width: 180px;
+  color: #2f2923;
+}
+
+.popup-content span {
+  color: #65584c;
+}
+
+@media (max-width: 860px) {
+  .map-app {
+    grid-template-columns: 1fr;
+  }
+
+  .shop-panel {
+    order: 2;
+    height: auto;
+    max-height: none;
+    padding: 20px;
+    border-top: 1px solid #e7ded2;
+    border-right: 0;
+  }
+
+  .map-panel {
+    order: 1;
+  }
+
+  .map-panel,
+  .leaflet-container {
+    min-height: 56vh;
+  }
+
+  h1 {
+    font-size: 1.8rem;
+  }
+}
+
+@media (max-width: 520px) {
+  .shop-panel {
+    padding: 16px;
+  }
+
+  .summary-row,
+  .detail-actions {
+    grid-template-columns: 1fr;
+  }
+
+  dl div {
+    grid-template-columns: 1fr;
+    gap: 3px;
+  }
+
+  .shop-card__topline {
+    display: grid;
+  }
+
+  .shop-card__topline span {
+    justify-self: start;
+  }
+}
