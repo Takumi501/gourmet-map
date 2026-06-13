@@ -18,8 +18,9 @@ function App() {
     [selectedShopId],
   )
 
-  const markerIcon = divIcon({
-    className: 'ramen-marker',
+  const createMarkerIcon = (isSelected: boolean) =>
+    divIcon({
+      className: `ramen-marker ${isSelected ? 'is-selected' : ''}`,
     html: `
       <span aria-hidden="true">
         <svg viewBox="0 0 48 48" role="img">
@@ -34,7 +35,7 @@ function App() {
     iconSize: [42, 42],
     iconAnchor: [21, 21],
     popupAnchor: [0, -22],
-  })
+    })
 
   const selectShop = (shop: RamenShop) => {
     setSelectedShopId(shop.id)
@@ -57,26 +58,6 @@ function App() {
           <span>{visibleRamenShops.length}店舗</span>
           <span>半径1.5km</span>
           <span>3.0点以上</span>
-        </div>
-
-        <div className="shop-list">
-          {visibleRamenShops.map((shop) => (
-            <button
-              className={`shop-card ${shop.id === selectedShopId ? 'is-active' : ''}`}
-              key={shop.id}
-              onClick={() => selectShop(shop)}
-              type="button"
-            >
-              <span className="shop-card__topline">
-                <strong>{shop.name}</strong>
-                <span>{shop.tabelogScore.toFixed(2)}</span>
-              </span>
-              <span className="shop-card__address">{shop.address}</span>
-              <span className="shop-card__meta">
-                {shop.popularItem} / {shop.priceRange}
-              </span>
-            </button>
-          ))}
         </div>
 
         {selectedShop && (
@@ -123,6 +104,26 @@ function App() {
             </div>
           </section>
         )}
+
+        <div className="shop-list">
+          {visibleRamenShops.map((shop) => (
+            <button
+              className={`shop-card ${shop.id === selectedShopId ? 'is-active' : ''}`}
+              key={shop.id}
+              onClick={() => selectShop(shop)}
+              type="button"
+            >
+              <span className="shop-card__topline">
+                <strong>{shop.name}</strong>
+                <span>{shop.tabelogScore.toFixed(2)}</span>
+              </span>
+              <span className="shop-card__address">{shop.address}</span>
+              <span className="shop-card__meta">
+                {shop.popularItem} / {shop.priceRange}
+              </span>
+            </button>
+          ))}
+        </div>
       </aside>
 
       <section className="map-panel" aria-label="錦糸町駅周辺地図">
@@ -149,7 +150,7 @@ function App() {
           {visibleRamenShops.map((shop) => (
             <Marker
               eventHandlers={{ click: () => setSelectedShopId(shop.id) }}
-              icon={markerIcon}
+              icon={createMarkerIcon(shop.id === selectedShopId)}
               key={shop.id}
               position={shop.position}
             >
