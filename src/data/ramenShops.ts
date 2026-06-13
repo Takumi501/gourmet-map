@@ -167,6 +167,71 @@ export const ramenShops: RamenShop[] = [
       'https://www.google.com/maps/search/?api=1&query=炭火焼濃厚中華そば+大覇道',
     position: [35.69543, 139.8144],
   },
+  {
+    id: 'himuro',
+    name: '北海道ラーメンひむろ 錦糸町店',
+    address: '東京都墨田区錦糸3-4-9 ジョッコビル 1F',
+    hours: '月-土 11:00-翌4:00、日祝 11:00-翌2:00',
+    tabelogScore: 3.46,
+    popularItem: '札幌味噌ラーメン',
+    priceRange: '～999円',
+    tabelogUrl: 'https://tabelog.com/tokyo/A1312/A131201/13025308/',
+    googleMapUrl:
+      'https://www.google.com/maps/search/?api=1&query=北海道ラーメンひむろ+錦糸町店',
+    position: [35.6979, 139.81441],
+  },
+  {
+    id: 'hayashida',
+    name: 'らぁ麺 はやし田 錦糸町店',
+    address: '東京都墨田区江東橋3-13-1 KS15ビル 1F',
+    hours: '10:00-23:00',
+    tabelogScore: 3.22,
+    popularItem: '特製醤油らぁ麺',
+    priceRange: '～999円',
+    tabelogUrl: 'https://tabelog.com/tokyo/A1312/A131201/13287934/',
+    googleMapUrl:
+      'https://www.google.com/maps/search/?api=1&query=らぁ麺+はやし田+錦糸町店',
+    position: [35.69574, 139.81397],
+  },
+  {
+    id: 'menya-asahi',
+    name: '麺屋 旭 錦糸町店',
+    address: '東京都墨田区江東橋2-17-2',
+    hours: '10:00-23:00',
+    tabelogScore: 3.36,
+    popularItem: '横浜家系ラーメン',
+    priceRange: '1,000-1,999円',
+    tabelogUrl: 'https://tabelog.com/tokyo/A1312/A131201/13320396/',
+    googleMapUrl:
+      'https://www.google.com/maps/search/?api=1&query=麺屋+旭+錦糸町店',
+    position: [35.69523, 139.81219],
+  },
+  {
+    id: 'bunokiwami',
+    name: '家系 武の極み',
+    address: '東京都墨田区錦糸3-4-12',
+    hours: '月水木金土日 11:00-15:45 / 17:00-翌1:00、火曜定休',
+    tabelogScore: 3.5,
+    popularItem: '家系ラーメン',
+    priceRange: '～999円',
+    tabelogUrl: 'https://tabelog.com/tokyo/A1312/A131201/13242135/',
+    googleMapUrl:
+      'https://www.google.com/maps/search/?api=1&query=家系+武の極み+錦糸町',
+    position: [35.69792, 139.81415],
+  },
+  {
+    id: 'tomato-men',
+    name: '太陽のトマト麺 錦糸町本店',
+    address: '東京都墨田区江東橋1-11-8 昭和第一ビル 1F',
+    hours: '11:00-23:00',
+    tabelogScore: 3.18,
+    popularItem: '太陽のチーズラーメン',
+    priceRange: '1,000-1,999円',
+    tabelogUrl: 'https://tabelog.com/tokyo/A1312/A131201/13045982/',
+    googleMapUrl:
+      'https://www.google.com/maps/search/?api=1&query=太陽のトマト麺+錦糸町本店',
+    position: [35.69456, 139.81062],
+  },
 ]
 
 export const visibleRamenShops = ramenShops.filter(
